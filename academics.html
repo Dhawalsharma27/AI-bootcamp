@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore programs at Rungta Group of Institutions. Learn about our Engineering, Management, Pharmacy, and Applied Sciences programs.">
+  <title>Academics & Courses | Rungta Group of Institutions</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Floating Chatbot Widget -->
+  <div class="chatbot-widget" id="chatbotWidget">
+    <button class="chatbot-btn" id="chatbotBtn" aria-label="Open Chatbot">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+    </button>
+    <div class="chatbot-panel" id="chatbotPanel">
+      <div class="chatbot-header">
+        <div class="chatbot-header-info">
+          <div class="chatbot-avatar">R</div>
+          <div class="chatbot-header-text">
+            <h4>Rungta AI Assistant</h4>
+            <p>Online | Ask me anything</p>
+          </div>
+        </div>
+        <button class="chatbot-close" id="chatbotClose">&times;</button>
+      </div>
+      <div class="chatbot-body" id="chatbotBody">
+        <div class="chat-bubble bot">
+          Welcome to our Academics section! Select one of the quick replies below or type a query.
+        </div>
+      </div>
+      <div class="chatbot-options" id="chatbotOptions">
+        <button class="chat-option-btn" data-topic="courses">Explore Courses</button>
+        <button class="chat-option-btn" data-topic="placements">Placement Stats</button>
+        <button class="chat-option-btn" data-topic="scholarship">Scholarships</button>
+        <button class="chat-option-btn" data-topic="hostels">Hostel Facilities</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header id="mainHeader">
+    <div class="container header-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">R</div>
+        <span>RUNGTA</span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="academics.html" class="nav-link active">Academics</a>
+        <a href="admissions.html" class="nav-link">Admissions</a>
+        <a href="placements.html" class="nav-link">Placements</a>
+        <a href="life.html" class="nav-link">Life @ Rungta</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+        </button>
+        <a href="admissions.html" class="btn btn-primary">Apply Now</a>
+        <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle Menu">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Banner -->
+  <section class="section" style="padding-bottom: 20px; padding-top: 140px; background: linear-gradient(180deg, var(--bg-accent) 0%, var(--bg-primary) 100%);">
+    <div class="container" style="text-align: center;">
+      <h1 style="font-size: 3rem; margin-bottom: 10px;">Explore Our Programs</h1>
+      <p style="color: var(--text-muted); font-size: 1.1rem; max-width: 600px; margin: 0 auto 30px auto;">Choose from our wide variety of industrial certifications and academic degrees aligned with global standards.</p>
+    </div>
+  </section>
+
+  <!-- Course Explorer Controls -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="explorer-controls">
+        <div class="search-box">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <input type="text" class="form-input" id="courseSearch" placeholder="Search for courses (e.g., Computer Science, Pharmacy, MBA)...">
+        </div>
+        <div class="filter-group">
+          <select class="form-select" id="schoolFilter" style="min-width: 200px;">
+            <option value="all">All Schools</option>
+            <option value="engineering">Engineering</option>
+            <option value="management">Management</option>
+            <option value="pharmacy">Pharmacy</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Courses Grid -->
+      <div class="courses-grid" id="coursesGrid">
+        <!-- CSE -->
+        <div class="card course-card" data-school="engineering">
+          <div class="course-header">
+            <span class="course-duration">4 Years</span>
+            <span class="course-elg">Eligibility: <span>12th Sci (PCM)</span></span>
+          </div>
+          <h3>B.Tech - Computer Science</h3>
+          <p>Gain specialized knowledge in AI, Machine Learning, Data Analytics, and Full Stack Web Engineering.</p>
+          <div class="course-footer">
+            <a href="admissions.html" class="btn btn-outline" style="padding: 6px 16px; font-size: 0.85rem;">Enquire Now</a>
+          </div>
+        </div>
+        <!-- Mech -->
+        <div class="card course-card" data-school="engineering">
+          <div class="course-header">
+            <span class="course-duration">4 Years</span>
+            <span class="course-elg">Eligibility: <span>12th Sci (PCM)</span></span>
+          </div>
+          <h3>B.Tech - Mechanical Engineering</h3>
+          <p>Explore automation, CAD design, thermodynamics, and modern smart machinery paradigms.</p>
+          <div class="course-footer">
+            <a href="admissions.html" class="btn btn-outline" style="padding: 6px 16px; font-size: 0.85rem;">Enquire Now</a>
+          </div>
+        </div>
+        <!-- Civil -->
+        <div class="card course-card" data-school="engineering">
+          <div class="course-header">
+            <span class="course-duration">4 Years</span>
+            <span class="course-elg">Eligibility: <span>12th Sci (PCM)</span></span>
+          </div>
+          <h3>B.Tech - Civil Engineering</h3>
+          <p>Master structural engineering, geo-technical configurations, hydraulics, and highway developments.</p>
+          <div class="course-footer">
+            <a href="admissions.html" class="btn btn-outline" style="padding: 6px 16px; font-size: 0.85rem;">Enquire Now</a>
+          </div>
+        </div>
+        <!-- EEE -->
+        <div class="card course-card" data-school="engineering">
+          <div class="course-header">
+            <span class="course-duration">4 Years</span>
+            <span class="course-elg">Eligibility: <span>12th Sci (PCM)</span></span>
+          </div>
+          <h3>B.Tech - Electrical Engineering</h3>
+          <p>Learn clean energy networks, embedded systems, microprocessors, and smart power grids.</p>
+          <div class="course-footer">
+            <a href="admissions.html" class="btn btn-outline" style="padding: 6px 16px; font-size: 0.85rem;">Enquire Now</a>
+          </div>
+        </div>
+
+        <!-- MBA Analytics -->
+        <div class="card course-card" data-school="management">
+          <div class="course-header">
+            <span class="course-duration">2 Years</span>
+            <span class="course-elg">Eligibility: <span>Graduation (>50%)</span></span>
+          </div>
+          <h3>MBA - Business Analytics</h3>
+          <p>Empower your corporate decisions with data modeling, visualization, and strategic analytics.</p>
+          <div class="course-footer">
+            <a href="admissions.html" class="btn btn-outline" style="padding: 6px 16px; font-size: 0.85rem;">Enquire Now</a>
+          </div>
+        </div>
+        <!-- MBA Finance -->
+        <div class="card course-card" data-school="management">
+          <div class="course-header">
+            <span class="course-duration">2 Years</span>
+            <span class="course-elg">Eligibility: <span>Graduation (>50%)</span></span>
+          </div>
+          <h3>MBA - Finance & HR</h3>
+          <p>Develop critical skills in recruitment strategy, portfolios management, risk assessment, and organizational behavior.</p>
+          <div class="course-footer">
+            <a href="admissions.html" class="btn btn-outline" style="padding: 6px 16px; font-size: 0.85rem;">Enquire Now</a>
+          </div>
+        </div>
+        <!-- BBA -->
+        <div class="card course-card" data-school="management">
+          <div class="course-header">
+            <span class="course-duration">3 Years</span>
+            <span class="course-elg">Eligibility: <span>12th Class</span></span>
+          </div>
+          <h3>BBA - Global Management</h3>
+          <p>Lay down strong foundations in entrepreneurship, macroeconomics, and cross-border operations.</p>
+          <div class="course-footer">
+            <a href="admissions.html" class="btn btn-outline" style="padding: 6px 16px; font-size: 0.85rem;">Enquire Now</a>
+          </div>
+        </div>
+
+        <!-- B.Pharm -->
+        <div class="card course-card" data-school="pharmacy">
+          <div class="course-header">
+            <span class="course-duration">4 Years</span>
+            <span class="course-elg">Eligibility: <span>12th Sci (PCB/M)</span></span>
+          </div>
+          <h3>Bachelor of Pharmacy (B.Pharm)</h3>
+          <p>Gain absolute authority in drug formulations, clinical trials, pharmacology, and pharmacy legislation.</p>
+          <div class="course-footer">
+            <a href="admissions.html" class="btn btn-outline" style="padding: 6px 16px; font-size: 0.85rem;">Enquire Now</a>
+          </div>
+        </div>
+        <!-- D.Pharm -->
+        <div class="card course-card" data-school="pharmacy">
+          <div class="course-header">
+            <span class="course-duration">2 Years</span>
+            <span class="course-elg">Eligibility: <span>12th Sci (PCB/M)</span></span>
+          </div>
+          <h3>Diploma in Pharmacy (D.Pharm)</h3>
+          <p>Quick pathways to retail pharmacy operations, healthcare systems, and dispensing protocols.</p>
+          <div class="course-footer">
+            <a href="admissions.html" class="btn btn-outline" style="padding: 6px 16px; font-size: 0.85rem;">Enquire Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <div class="logo-icon">R</div>
+          <span>RUNGTA</span>
+        </a>
+        <p>Excellence in instruction, state-of-the-art research, and unmatched student guidance since 1999.</p>
+        <div class="social-links">
+          <a href="#" class="social-icon" aria-label="Facebook">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="Twitter">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="LinkedIn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Academics</h4>
+        <ul class="footer-links">
+          <li><a href="academics.html">Computer Science</a></li>
+          <li><a href="academics.html">Management Studies</a></li>
+          <li><a href="academics.html">Pharmacy School</a></li>
+          <li><a href="academics.html">Mechanical Eng.</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Admissions</h4>
+        <ul class="footer-links">
+          <li><a href="admissions.html">Scholarship Calculator</a></li>
+          <li><a href="admissions.html">How To Apply</a></li>
+          <li><a href="admissions.html">Fee Structures</a></li>
+          <li><a href="admissions.html">Eligibility Criteria</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul class="footer-contact">
+          <li>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            <span>Rungta Educational Campus, Bhilai, Chhattisgarh, India</span>
+          </li>
+          <li>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            <span>admissions@rungta.ac.in</span>
+          </li>
+          <li>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <span>+91-788-6666666</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Rungta Group of Institutions. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Mandatory Disclosures</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Syllabus Modal -->
+  <div class="modal" id="syllabusModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 id="modalCourseTitle">Course Syllabus</h3>
+        <button class="modal-close" id="modalCloseBtn" aria-label="Close Modal">&times;</button>
+      </div>
+      <div class="modal-body" id="modalSyllabusBody">
+        <!-- Content will be injected dynamically via JS -->
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
